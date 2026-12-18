@@ -1,0 +1,49 @@
+@import './fonts.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-ivory-50 text-charcoal-800 font-sans text-body;
+  }
+
+  /* Accessible gold focus rings */
+  *:focus-visible {
+    outline: 2px solid #d8bd83;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .container-luxury {
+    @apply mx-auto w-full max-w-container px-5 sm:px-8 lg:px-12;
+  }
+
+  .section-padding {
+    @apply py-16 sm:py-24 lg:py-32;
+  }
+
+  .eyebrow-light {
+    @apply inline-flex items-center font-sans text-eyebrow font-semibold uppercase text-gold-700 before:mr-2.5 before:inline-block before:h-px before:w-5 before:bg-gold-500;
+  }
+
+  .eyebrow-dark {
+    @apply inline-flex items-center font-sans text-eyebrow font-semibold uppercase text-gold-400 before:mr-2.5 before:inline-block before:h-px before:w-5 before:bg-gold-400/75;
+  }
+
+  .hairline-divider {
+    @apply h-px w-full bg-ivory-200;
+  }
+
+  .hairline-gold {
+    @apply h-px w-16 bg-gold-500;
+  }
+}

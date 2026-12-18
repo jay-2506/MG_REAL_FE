@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" fill="none" role="img" aria-label="MG REALTY">
+  <g transform="translate(4,4)">
+    <rect x="1.5" y="1.5" width="45" height="45" stroke="#D8BD83" stroke-width="1.5"/>
+    <path d="M10 35V14L20 24L30 14V19" stroke="#101C30" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M38 16H26V34H38V26H31" stroke="#101C30" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/>
+    <line x1="10" y1="38.5" x2="38" y2="38.5" stroke="#D8BD83" stroke-width="1.5"/>
+  </g>
+  <text x="66" y="28" fill="#101C30" font-family="Cinzel, Playfair Display, Georgia, serif" font-size="21" font-weight="600" letter-spacing="5">MG REALTY</text>
+  <text x="67" y="42" fill="#6E582B" font-family="Plus Jakarta Sans, sans-serif" font-size="8.5" font-weight="600" letter-spacing="3.2">GANDHINAGAR ADVISORY</text>
+</svg>

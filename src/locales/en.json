@@ -1,0 +1,40 @@
+{
+  "brand": {
+    "name": "MG REALTY",
+    "tagline": "Find Your Space. Build Your Future.",
+    "location": "Ahmedabad, Gujarat, India"
+  },
+  "nav": {
+    "home": "Home",
+    "properties": "Properties",
+    "residential": "Residential",
+    "commercial": "Commercial",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "scheduleConsultation": "Schedule a Consultation",
+    "account": "Concierge",
+    "console": "Console",
+    "signIn": "Sign In"
+  },
+  "hero": {
+    "eyebrow": "Ahmedabad Property Advisory",
+    "headline": "Find a Property That Feels Like Home.",
+    "subheadline": "A discreet, customer-first brokerage guiding residential and commercial decisions across Ahmedabad with market precision and honest counsel."
+  },
+  "sampleNotice": {
+    "badge": "Sample Preview Listing",
+    "banner": "Development Preview — Illustrative sample properties are shown below. Live verified listings will replace these entries once published by MG REALTY."
+  },
+  "common": {
+    "viewDetails": "View Details",
+    "requestCallback": "Request a Callback",
+    "scheduleVisit": "Schedule a Site Visit",
+    "contactAdvisor": "Contact Advisor",
+    "saveFavorite": "Save to favourites",
+    "removeFavorite": "Remove from favourites",
+    "clearFilters": "Clear all filters",
+    "loading": "Loading",
+    "verifiedLabel": "Verified"
+  }
+}

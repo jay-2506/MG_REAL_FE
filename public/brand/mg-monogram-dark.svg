@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="MG REALTY Monogram">
+  <rect x="2" y="2" width="44" height="44" stroke="#D8BD83" stroke-width="1.5"/>
+  <!-- Architectural M (two pillars + pitched roofline) -->
+  <path d="M10 35V14L20 24L30 14V19" stroke="#101C30" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- Interlocking G (courtyard return + threshold) -->
+  <path d="M38 16H26V34H38V26H31" stroke="#101C30" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- Gold lintel accent -->
+  <line x1="10" y1="38.5" x2="38" y2="38.5" stroke="#D8BD83" stroke-width="1.5"/>
+</svg>
